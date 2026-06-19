@@ -281,5 +281,5 @@ RunService.RenderStepped:Connect(function()
                 box.Size = UDim2.new(0, 36, 0, 44)
             end
         end
-    end
-  end
+    end)
+  
